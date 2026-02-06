@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projeto Final - Processamento Computacional: Funcionamento Interno de um Computador">
+    <title>Processamento Computacional - Funcionamento do Computador</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loadingScreen" class="loading-screen">
+        <div class="loader">
+            <div class="loader-inner">
+                <div class="loader-line-wrap">
+                    <div class="loader-line"></div>
+                </div>
+                <div class="loader-line-wrap">
+                    <div class="loader-line"></div>
+                </div>
+                <div class="loader-line-wrap">
+                    <div class="loader-line"></div>
+                </div>
+                <div class="loader-line-wrap">
+                    <div class="loader-line"></div>
+                </div>
+                <div class="loader-line-wrap">
+                    <div class="loader-line"></div>
+                </div>
+            </div>
+            <p class="loader-text">Carregando...</p>
+        </div>
+    </div>
+
+    <!-- Barra de Progresso de Scroll -->
+    <div id="scrollProgress" class="scroll-progress"></div>
+
+    <!-- Header / Navegação -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <h1 class="logo">💻 Processamento Computacional</h1>
+                <ul class="nav-menu">
+                    <li><a href="#inicio" class="nav-link">Início</a></li>
+                    <li><a href="#organizacao" class="nav-link">Organização</a></li>
+                    <li><a href="#tarefas" class="nav-link">Tarefas</a></li>
+                    <li><a href="#componentes" class="nav-link">Componentes</a></li>
+                    <li><a href="#memoria" class="nav-link">Memória</a></li>
+                </ul>
+                <button class="menu-toggle" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-background">
+            <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExeXdvdnEyOTJyYWxwNXJoeWV5bDluN3JwNHd4dXRwZmxvOXJxd3FuMiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/LMcB8XospGZO8UQq87/giphy.gif" alt="Background Animation" class="hero-gif">
+        </div>
+        <div class="hero-content">
+            <h2 class="hero-title">Funcionamento Interno de um Computador</h2>
+            <p class="hero-subtitle">Explorando a arquitetura e organização dos sistemas computacionais</p>
+            <a href="#organizacao" class="btn-primary">Começar Exploração</a>
+        </div>
+        <div class="hero-animation">
+            <div class="circuit-animation"></div>
+        </div>
+    </section>
+
+    <!-- Seção: Organização de um Computador -->
+    <section id="organizacao" class="section">
+        <div class="container">
+            <h2 class="section-title">Organização de um Computador</h2>
+            <p class="section-intro">
+                Um computador é um sistema complexo composto por várias unidades interligadas que trabalham em conjunto 
+                para processar informações. A organização refere-se à forma como estes componentes estão estruturados e 
+                comunicam entre si.
+            </p>
+            
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=600" alt="Arquitetura de Computador" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect fill=%22%23e0e0e0%22 width=%22400%22 height=%22300%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 fill=%22%23999%22 font-size=%2218%22%3EImagem: Arquitetura%3C/text%3E%3C/svg%3E'">
+                    </div>
+                    <div class="card-content">
+                        <h3>Arquitetura de Von Neumann</h3>
+                        <p>
+                            A arquitetura clássica baseia-se em quatro componentes principais: Unidade Central de Processamento (CPU), 
+                            Memória, Dispositivos de Entrada e Dispositivos de Saída. Todos comunicam através de um barramento comum.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTszHYHflFrhn4UPJFhiMdOJ_J53vBiiluFBQ&s" alt="Sistema de Barramentos" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect fill=%22%23e0e0e0%22 width=%22400%22 height=%22300%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 fill=%22%23999%22 font-size=%2218%22%3EImagem: Barramentos%3C/text%3E%3C/svg%3E'">
+                    </div>
+                    <div class="card-content">
+                        <h3>Sistema de Barramentos</h3>
+                        <p>
+                            Os barramentos são vias de comunicação que permitem a transferência de dados, endereços e sinais de controlo 
+                            entre os diferentes componentes do sistema. Existem três tipos: barramento de dados, de endereços e de controlo.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-image">
+                        <img src="https://i0.wp.com/programadorcasual.com/wp-content/uploads/2020/08/sistema-operacional.png?resize=768%2C512&ssl=1" alt="Hierarquia do Sistema" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect fill=%22%23e0e0e0%22 width=%22400%22 height=%22300%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 fill=%22%23999%22 font-size=%2218%22%3EImagem: Hierarquia%3C/text%3E%3C/svg%3E'">
+                    </div>
+                    <div class="card-content">
+                        <h3>Hierarquia do Sistema</h3>
+                        <p>
+                            O computador organiza-se em níveis hierárquicos: hardware (nível mais baixo), firmware, sistema operativo 
+                            e aplicações (nível mais alto). Cada nível abstrai a complexidade do nível inferior.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção: Descrição de uma Tarefa Computacional -->
+    <section id="tarefas" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Descrição de uma Tarefa Computacional</h2>
+            <p class="section-intro">
+                Uma tarefa computacional é uma sequência de operações que o computador executa para processar dados e produzir resultados. 
+                Estas tarefas seguem um ciclo bem definido de execução.
+            </p>
+
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-image">
+                        <img src="https://media.brainly.com.br/image/rs:fill/w:1920/q:75/plain/https://pt-static.z-dn.net/files/d3b/a5c385ae12212b1c3aa33400e2044789.png" alt="Programa e Dados" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect fill=%22%23e0e0e0%22 width=%22400%22 height=%22300%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 fill=%22%23999%22 font-size=%2218%22%3EImagem: Programa%3C/text%3E%3C/svg%3E'">
+                    </div>
+                    <div class="card-content">
+                        <h3>Programa e Dados</h3>
+                        <p>
+                            Uma tarefa computacional consiste em um programa (sequência de instruções) e dados (informação a processar). 
+                            O programa define o que fazer, enquanto os dados são o material sobre o qual se trabalha.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=600" alt="Tipos de Tarefas" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect fill=%22%23e0e0e0%22 width=%22400%22 height=%22300%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 fill=%22%23999%22 font-size=%2218%22%3EImagem: Tipos%3C/text%3E%3C/svg%3E'">
+                    </div>
+                    <div class="card-content">
+                        <h3>Tipos de Tarefas</h3>
+                        <p>
+                            As tarefas podem ser de processamento (cálculos), entrada/saída (comunicação com periféricos), 
+                            controlo (gestão de recursos) ou armazenamento (leitura/escrita em memória).
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção: Fase de Execução de uma Tarefa -->
+    <section id="execucao" class="section">
+        <div class="container">
+            <h2 class="section-title">Fase de Execução de uma Tarefa</h2>
+            <p class="section-intro">
+                A execução de uma tarefa passa por várias fases sequenciais, desde a receção da instrução até à produção do resultado final.
+            </p>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-icon">1</div>
+                    <div class="timeline-content">
+                        <h3>Buscar (Fetch)</h3>
+                        <p>A CPU busca a próxima instrução da memória principal, utilizando o contador de programa (PC) para localizar o endereço correto.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-icon">2</div>
+                    <div class="timeline-content">
+                        <h3>Decodificar (Decode)</h3>
+                        <p>A unidade de controlo decodifica a instrução, identificando a operação a realizar e os operandos necessários.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-icon">3</div>
+                    <div class="timeline-content">
+                        <h3>Executar (Execute)</h3>
+                        <p>A unidade lógica e aritmética (ALU) executa a operação especificada, utilizando os dados dos registos ou da memória.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-icon">4</div>
+                    <div class="timeline-content">
+                        <h3>Escrever (Write-back)</h3>
+                        <p>O resultado da operação é escrito de volta nos registos ou na memória, e o contador de programa é atualizado.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção: Unidades de Execução e Computador como Conjunto -->
+    <section id="unidades" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Unidades de Execução de Tarefas</h2>
+            <p class="section-intro">
+                O computador pode ser visto como um conjunto de unidades de execução especializadas, cada uma responsável por 
+                uma função específica no processamento de informações.
+            </p>
+
+            <div class="cards-grid">
+                <div class="card card-featured">
+                    <div class="card-image">
+                        <img src="https://tm.ibxk.com.br/2024/07/18/18205612946009.jpg?ims=400x0/filters:quality(70)" alt="Unidade de Processamento (CPU)" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect fill=%22%23e0e0e0%22 width=%22400%22 height=%22300%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 fill=%22%23999%22 font-size=%2218%22%3EImagem: CPU%3C/text%3E%3C/svg%3E'">
+                    </div>
+                    <div class="card-content">
+                        <h3>Unidade de Processamento (CPU)</h3>
+                        <p>
+                            Responsável pela execução de instruções e processamento de dados. Contém a ALU (operações aritméticas e lógicas), 
+                            registos (armazenamento temporário) e unidade de controlo (coordenação das operações). O diagrama mostra a arquitetura 
+                            de Von Neumann com fluxo de dados entre entrada, CPU (com Unidade de Controlo, ALU, Registradores e Unidade de Memória), e saída.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card card-featured">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600" alt="Unidade de Memória" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect fill=%22%23e0e0e0%22 width=%22400%22 height=%22300%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 fill=%22%23999%22 font-size=%2218%22%3EImagem: Memória%3C/text%3E%3C/svg%3E'">
+                    </div>
+                    <div class="card-content">
+                        <h3>Unidade de Memória</h3>
+                        <p>
+                            Armazena programas e dados. Organiza-se em hierarquia: registos (mais rápido), cache, memória principal (RAM) 
+                            e memória secundária (disco). Cada nível tem diferentes velocidades e capacidades.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card card-featured">
+                    <div class="card-image">
+                        <img src="https://blog.razor.com.br/wp-content/uploads/2024/12/IMAGEM-MEIO-BLOG3-1-1.webp" alt="Unidade de Entrada/Saída" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect fill=%22%23e0e0e0%22 width=%22400%22 height=%22300%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 fill=%22%23999%22 font-size=%2218%22%3EImagem: I/O%3C/text%3E%3C/svg%3E'">
+                    </div>
+                    <div class="card-content">
+                        <h3>Unidade de Entrada/Saída</h3>
+                        <p>
+                            Gerencia a comunicação com dispositivos externos. Inclui controladores de dispositivos que traduzem 
+                            sinais entre o computador e periféricos como teclado, rato, monitor e impressoras.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <h3>Computador como Conjunto de Unidades de Execução</h3>
+                <p>
+                    O computador funciona como um sistema integrado onde todas as unidades trabalham em conjunto. A CPU coordena as operações, 
+                    a memória fornece armazenamento rápido, e as unidades de I/O permitem interação com o mundo exterior. Esta arquitetura 
+                    permite que o computador execute tarefas complexas através da coordenação eficiente de múltiplas unidades especializadas.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção: Componentes de um Computador -->
+    <section id="componentes" class="section">
+        <div class="container">
+            <h2 class="section-title">Componentes de um Computador</h2>
+            <p class="section-intro">
+                Um computador moderno é composto por diversos componentes físicos e lógicos que trabalham em conjunto para processar informações.
+            </p>
+
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-image">
+                        <img src="https://s2-techtudo.glbimg.com/KP2PpPzVGjmQFyzy9rl3_8Y02SA=/0x0:620x411/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2021/4/c/u337dhRkulx3RdOTPqHA/2012-04-13-o-que-e-placa-mae2.jpg" alt="Placa Mãe" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect fill=%22%23e0e0e0%22 width=%22400%22 height=%22300%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 fill=%22%23999%22 font-size=%2218%22%3EImagem: Placa Mãe%3C/text%3E%3C/svg%3E'">
+                    </div>
+                    <div class="card-content">
+                        <h3>Placa Mãe (Motherboard)</h3>
+                        <p>
+                            A placa principal que conecta todos os componentes. Contém o chipset, slots de expansão, conectores para 
+                            periféricos e circuitos de comunicação entre componentes.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600" alt="Dispositivos de Entrada" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect fill=%22%23e0e0e0%22 width=%22400%22 height=%22300%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 fill=%22%23999%22 font-size=%2218%22%3EImagem: Entrada%3C/text%3E%3C/svg%3E'">
+                    </div>
+                    <div class="card-content">
+                        <h3>Dispositivos de Entrada</h3>
+                        <p>
+                            Permitem introduzir dados no computador: teclado, rato, scanner, microfone, câmara, etc. Convertem 
+                            informação física ou analógica em sinais digitais.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-image">
+                        <img src="https://image.slidesharecdn.com/apresentao2-140923125009-phpapp01/75/Perifericos-de-Saida-5-2048.jpg" alt="Dispositivos de Saída" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect fill=%22%23e0e0e0%22 width=%22400%22 height=%22300%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 fill=%22%23999%22 font-size=%2218%22%3EImagem: Saída%3C/text%3E%3C/svg%3E'">
+                    </div>
+                    <div class="card-content">
+                        <h3>Dispositivos de Saída</h3>
+                        <p>
+                            Apresentam resultados ao utilizador: monitor, impressora, colunas, projetor, etc. Convertem sinais 
+                            digitais em informação perceptível pelo utilizador.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-image">
+                        <img src="https://www.criandobits.com.br/wp-content/uploads/2022/01/disp-armazenamento.jpg" alt="Armazenamento Secundário" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect fill=%22%23e0e0e0%22 width=%22400%22 height=%22300%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 fill=%22%23999%22 font-size=%2218%22%3EImagem: Armazenamento%3C/text%3E%3C/svg%3E'">
+                    </div>
+                    <div class="card-content">
+                        <h3>Armazenamento Secundário</h3>
+                        <p>
+                            Dispositivos de armazenamento permanente: disco rígido (HDD), unidade de estado sólido (SSD), 
+                            unidades óticas (CD/DVD). Mantêm dados mesmo quando o computador está desligado.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-image">
+                        <img src="https://s2-techtudo.glbimg.com/3Q6PFidWGiHiEpEs-Pr0eDys8Gc=/0x0:1900x1268/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2025/n/u/p49QB0T7Swj2BiJhPo2Q/dewatermark.ai-1747770248451-1-.png" alt="Fonte de Alimentação" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect fill=%22%23e0e0e0%22 width=%22400%22 height=%22300%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 fill=%22%23999%22 font-size=%2218%22%3EImagem: Fonte%3C/text%3E%3C/svg%3E'">
+                    </div>
+                    <div class="card-content">
+                        <h3>Fonte de Alimentação</h3>
+                        <p>
+                            Converte energia elétrica da rede em tensões adequadas para os componentes. Fornece energia estável 
+                            e regulada necessária para o funcionamento do sistema.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-image">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJgzgV7S8y7sijygA5_dcnKW34AKDbSj0CsQ&s" alt="Sistema de Refrigeração" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect fill=%22%23e0e0e0%22 width=%22400%22 height=%22300%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 fill=%22%23999%22 font-size=%2218%22%3EImagem: Refrigeração%3C/text%3E%3C/svg%3E'">
+                    </div>
+                    <div class="card-content">
+                        <h3>Sistema de Refrigeração</h3>
+                        <p>
+                            Mantém os componentes a temperaturas adequadas. Inclui ventoinhas, dissipadores de calor e, em sistemas 
+                            avançados, refrigeração líquida. Previne sobreaquecimento que pode danificar componentes.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção: Unidade de Memória -->
+    <section id="memoria" class="section">
+        <div class="container">
+            <h2 class="section-title">Unidade de Memória</h2>
+            <p class="section-intro">
+                A memória é essencial para o funcionamento do computador, armazenando programas, dados e resultados de processamento. 
+                Organiza-se em uma hierarquia que equilibra velocidade, capacidade e custo.
+            </p>
+
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-image card-image-large">
+                        <img src="https://devjuniorplus.com.br/assets/images/Hierarquia-de-memoria-e-representad-0-0.png" alt="Hierarquia de Memória" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect fill=%22%23e0e0e0%22 width=%22400%22 height=%22300%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 text-anchor=%22middle%22 fill=%22%23999%22 font-size=%2218%22%3EImagem: Hierarquia%3C/text%3E%3C/svg%3E'">
+                    </div>
+                    <div class="card-content">
+                        <h3>Hierarquia de Memória</h3>
+                        <p>
+                            A hierarquia organiza memórias por velocidade e capacidade: Registos (mais rápido, menor) → Cache → 
+                            RAM → Armazenamento secundário (mais lento, maior). O sistema move dados entre níveis para otimizar 
+                            desempenho.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <h3>Características da Memória</h3>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <strong>Volatilidade:</strong> RAM é volátil (perde dados sem energia), enquanto armazenamento secundário é não-volátil.
+                    </div>
+                    <div class="feature-item">
+                        <strong>Velocidade:</strong> Registos > Cache > RAM > Disco. A diferença de velocidade é de várias ordens de grandeza.
+                    </div>
+                    <div class="feature-item">
+                        <strong>Capacidade:</strong> Inversamente proporcional à velocidade - memórias mais rápidas têm menor capacidade.
+                    </div>
+                    <div class="feature-item">
+                        <strong>Custo:</strong> Memórias mais rápidas são significativamente mais caras por byte armazenado.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Projeto Final - Processamento Computacional | UFCD 0802</p>
+            <p>Escola Profissional do Fundão</p>
+        </div>
+    </footer>
+
+    <!-- Botão Voltar ao Topo -->
+    <button id="scrollTop" class="scroll-top" aria-label="Voltar ao topo">
+        ↑
+    </button>
+
+    <script src="java.js"></script>
+</body>   
+</html>
